@@ -1,0 +1,5 @@
+{
+  "name": "Bubble Burst Advance",
+  "description": "A high-performance, physics-based bubble shooter game with match-3 mechanics, special power-ups, and smooth canvas animations.",
+  "requestFramePermissions": []
+}
